@@ -35,7 +35,7 @@ static void Event_PlayerTeam(Event event, const char[] name, bool dontBroadcast)
 {
 	int client = GetClientOfUserId(event.GetInt("userid"));
 	
-	if (IsPlayingAsRobot(client))
+	if (IsPlayingAsRobot(client) && IsClientInGame(client))
 	{
 		StopIdleSound(client);
 		
