@@ -64,7 +64,7 @@
 			}
 			"CTFPlayer::DropCurrencyPack"
 			{
-				"windows"	"\x55\x8B\xEC\x83\xEC\x18\x57\x8B\xF9\x8B\x07"
+				"windows"	"\x55\x8B\xEC\x83\xEC\x24\x57\x8B\xF9\x8B\x07"
 				"linux"		"@_ZN9CTFPlayer16DropCurrencyPackE17CurrencyRewards_tibP11CBasePlayer"
 			}
 			"CTFGameRules::DistributeCurrencyAmount"
