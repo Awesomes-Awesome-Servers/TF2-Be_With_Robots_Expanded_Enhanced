@@ -256,6 +256,12 @@ void PostInventoryApplication(int client)
 
 void RemoveObject(int client, int pObject)
 {
+	if (!IsValidEdict(pObject) || !BaseEntity_IsBaseObject(pObject))
+		ThrowError("Invalid object %d", pObject);
+	
+	char sName[PLATFORM_MAX_PATH]; GetEdictClassname(pObject, sName, sizeof(sName));
+	LogMessage("Removing %d (%s) from %d (%N)", pObject, sName, client, client);
+	
 	SDKCall(m_hRemoveObject, client, pObject);
 }
 
